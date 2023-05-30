@@ -1,4 +1,4 @@
-Welcome to the hhh wiki!
+```
 Import-Module ActiveDirectory
 Import-Module SqlServer
 
@@ -33,3 +33,4 @@ try {
 catch {
     Write-Host "Error adding ${loginName} to the ${roleName} role: $_"
 }
+```
